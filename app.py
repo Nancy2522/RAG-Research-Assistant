@@ -609,27 +609,5 @@ Question:
 Answer:
 """
 
-        try:
-            response = requests.post(
-                "http://localhost:11434/api/generate",
-                json={
-                    "model": "llama3.2",
-                    "prompt": prompt,
-                    "stream": False
-                }
-            )
-
-            if response.status_code == 200:
-                answer = response.json()["response"]
-                st.subheader("Answer")
-                st.write(answer)
-            else:
-                st.error(
-                    "Ollama is not running. Please start Ollama first."
-                )
-
-        except Exception:
-            st.error(
-                "Could not connect to Ollama. "
-                "Please make sure Ollama is installed and running."
-            )
+      st.subheader("Relevant Information")
+        st.write(context)
