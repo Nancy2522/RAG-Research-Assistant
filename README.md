@@ -1,4 +1,6 @@
-📚 RAG Research Assistant
+ 📚 RAG Research Assistant
+
+🚀 *Live Demo:* https://rag-research-assistant-we9cxzq9vaww9a4qn876rb.streamlit.app/
 
 An AI-powered Retrieval-Augmented Generation (RAG) application that allows users to upload PDF documents and ask questions based on their content.
 
