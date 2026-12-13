@@ -1,0 +1,7 @@
+venv/
+_pycache_/
+*.py[cod]
+chroma_db/
+.env
+.streamlit/secrets.toml
+*.pdf
